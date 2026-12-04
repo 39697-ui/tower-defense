@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tower Defense | Projeto PAP</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f5fa;
+    color: #20243a;
+}
+
+header {
+    background: #17152f;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+}
+
+nav a:hover {
+    color: #b9a5ff;
+}
+
+.hero {
+    min-height: 490px;
+    background: linear-gradient(135deg, #17152f, #49318b);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 700px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #e2dcff;
+}
+
+.hero button {
+    margin-top: 28px;
+    padding: 14px 28px;
+    background: #a78bfa;
+    border: none;
+    border-radius: 8px;
+    color: #17152f;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #49318b;
+}
+
+section p {
+    line-height: 1.8;
+    color: #52566c;
+    font-size: 17px;
+}
+
+.sobre {
+    background: white;
+}
+
+.cartoes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.cartao {
+    background: white;
+    padding: 25px;
+    border-radius: 13px;
+    border: 1px solid #e3e0f0;
+    transition: .3s;
+}
+
+.cartao:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #30205c15;
+}
+
+.cartao h3 {
+    color: #6847b8;
+    margin-bottom: 12px;
+}
+
+.objetivos {
+    background: #f4f5fa;
+}
+
+footer {
+    background: #17152f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width:600px) {
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    nav a {
+        margin: 0 10px 0 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🎮 Tower Defense</div>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre o Projeto</a>
+        <a href="#objetivos">Objetivos</a>
+    </nav>
+</header>
+
+<!-- PÁGINA INICIAL -->
+
+<div class="hero" id="inicio">
+
+    <h1>TOWER DEFENSE</h1>
+
+    <p>
+        Um jogo de estratégia desenvolvido no Roblox Studio,
+        no qual os jogadores têm de defender uma torre contra
+        várias vagas de inimigos, utilizando magos e poderes mágicos.
+    </p>
+
+    <button onclick="document.getElementById('sobre').scrollIntoView()">
+        Conhecer o Projeto
+    </button>
+
+</div>
+
+<!-- SOBRE O PROJETO -->
+
+<section class="sobre" id="sobre">
+
+    <h2>Sobre o Projeto</h2>
+
+    <p>
+        Este projeto consiste no desenvolvimento de um videojogo
+        do género Tower Defense, utilizando a plataforma
+        Roblox Studio.
+    </p>
+
+    <br>
+
+    <p>
+        Neste jogo, os jogadores terão de defender uma torre
+        contra diferentes tipos de inimigos, como zombies,
+        esqueletos e outras criaturas.
+    </p>
+
+    <br>
+
+    <p>
+        Para proteger a torre, serão utilizados magos com
+        capacidades de ataque mágico. Estes permanecem
+        posicionados no mapa e atacam automaticamente
+        os inimigos que entram no seu alcance.
+    </p>
+
+    <br>
+
+    <p>
+        O jogo contará também com um sistema de teletransporte,
+        que permitirá aos jogadores deslocarem-se entre
+        diferentes áreas do jogo.
+    </p>
+
+</section>
+
+<!-- OBJETIVOS -->
+
+<section class="objetivos" id="objetivos">
+
+    <h2>Objetivos do Projeto</h2>
+
+    <p>
+        O principal objetivo é desenvolver um jogo funcional
+        e divertido, aplicando conhecimentos de programação,
+        criação de ambientes e desenvolvimento de videojogos.
+    </p>
+
+    <div class="cartoes">
+
+        <div class="cartao">
+            <h3>🧙 Sistema de Magos</h3>
+            <p>
+                Criar personagens mágicas capazes de atacar
+                automaticamente os inimigos e proteger a torre.
+            </p>
+        </div>
+
+        <div class="cartao">
+            <h3>🧟 Sistema de Inimigos</h3>
+            <p>
+                Desenvolver diferentes tipos de inimigos,
+                incluindo zombies, esqueletos e outras criaturas.
+            </p>
+        </div>
+
+        <div class="cartao">
+            <h3>🌀 Sistema de Teletransporte</h3>
+            <p>
+                Implementar mecanismos que permitam aos jogadores
+                deslocarem-se entre diferentes zonas do jogo.
+            </p>
+        </div>
+
+        <div class="cartao">
+            <h3>🏰 Defesa da Torre</h3>
+            <p>
+                Criar um sistema de defesa no qual os jogadores
+                têm de impedir que os inimigos alcancem a torre.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>Projeto da Prova de Aptidão Profissional</p>
+    <p>Tower Defense | Desenvolvido no Roblox Studio</p>
+</footer>
+
+</body>
+</html>
